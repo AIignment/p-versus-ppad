@@ -7,8 +7,8 @@ category: "Theoretical computer science"
 discipline: "Computer Science"
 status: "live"
 url: "https://agi.alignment.id/p/p-versus-ppad/"
-repo: "https://github.com/AIignment/agiathome"
-verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+repo: "https://github.com/AIignment/p-versus-ppad"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
 tags:
   - agihome/program
   - agihome/discipline/cs
@@ -25,8 +25,10 @@ Resolve whether every total search relation R in PPAD has a deterministic polyno
 
 ## Steps
 
+- [[programs/p-versus-ppad/frt_fedad641b51a|Push the frontier: Deterministic Polynomial-Time Solvability of PPAD (P versus PPAD)]] `verified` · w60
 - [[programs/p-versus-ppad/pm-034-formalize|Formalize Deterministic Polynomial-Time Solvability of PPAD (P versus PPAD) in Lean 4]] `verifying` · w20
 - [[programs/p-versus-ppad/pm-034-frontier|Map barriers, subcases & attack frontier for Deterministic Polynomial-Time Solvability of PPAD (P versus PPAD)]] `open` · w30
+- [[programs/p-versus-ppad/task_88eb86817ad723cd|Extend the End-of-Line scan to explicit congruence cells]] `verified` · w10
 
 <!-- agihome:end -->
 
